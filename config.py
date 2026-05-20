@@ -1,4 +1,4 @@
-# News API Configuration
+# News API Configuration from newsapi.com
 NEWS_API_KEY = "eb08a2eaab2c40f49a3ed5d8ef40b58c"
 NEWS_API_BASE_URL = "https://newsapi.org/v2/everything"
 
